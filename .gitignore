@@ -1,0 +1,64 @@
+# Build and publish outputs
+artifacts/
+dist/
+publish/
+**/bin/
+**/obj/
+**/build/
+**/out/
+
+# Generated reverse-engineering data and game-derived dumps
+reflection-dump/
+dumps/
+CppSDK/
+IDAMappings/
+Mappings/
+GObjects-Dump*.txt
+*.usmap
+*.idmap
+
+# Local-only dump helpers and downloaded dependencies
+tools/
+third_party/
+vendor/
+packages/
+
+# Native and managed binaries
+*.dll
+*.exe
+*.pdb
+*.lib
+*.exp
+*.obj
+*.ilk
+*.iobj
+*.ipdb
+*.tlog
+*.recipe
+
+# IDE, cache, logs and local configuration
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.cache
+*.log
+*.tmp
+*.temp
+.env
+.env.*
+!.env.example
+
+# Archives and crash/runtime data
+*.zip
+*.7z
+*.rar
+*.dmp
+*.dump
+Saved/
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
